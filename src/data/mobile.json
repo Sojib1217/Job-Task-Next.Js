@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 17 Pro Max",
+    "price": 150000,
+    "rating": 4.9,
+    "description": "Apple flagship smartphone with the powerful A17 chip, ProMotion display, and a premium camera system. Ideal for photography, gaming, and smooth multitasking. Comes with a long-lasting battery and premium build quality.",
+    "image": "https://i.ibb.co.com/GQ4FxHMF/ubeyonroad-o-LZ2ht-MNhb-A-unsplash.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Samsung Galaxy S25 Ultra",
+    "price": 120000,
+    "rating": 4.8,
+    "description": "Samsung's top-tier phone with a large Dynamic AMOLED display, excellent camera performance, and strong battery life. Perfect for content creators and power users who need a premium experience.",
+    "image": "https://i.ibb.co.com/2QRXpmy/amanz-mz-NVf-DZMUPA-unsplash.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Xiaomi 17 Ultra",
+    "price": 90000,
+    "rating": 4.7,
+    "description": "A high-end flagship phone offering excellent value with top-tier specs, fast performance, and a great camera setup. Perfect for users who want flagship features without paying top price.",
+    "image": "https://i.ibb.co.com/zhLVgkPn/thai-nguyen-z-CQT4-Zbxj-MM-unsplash.jpg"
+  },
+  {
+    "id": "4",
+    "name": "OnePlus 13",
+    "price": 85000,
+    "rating": 4.6,
+    "description": "OnePlus flagship phone known for its fast performance, clean software, and premium display. Great for gamers and heavy users who want smooth UI and quick charging.",
+    "image": "https://i.ibb.co.com/Nd1LxgjJ/georgiy-lyamin-q-Ka2wh-Ez-KTw-unsplash.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Google Pixel 10 Pro",
+    "price": 95000,
+    "rating": 4.5,
+    "description": "Google's best camera phone with clean Android experience and fast software updates. Ideal for photography lovers and users who want a smooth and secure OS experience.",
+    "image": "https://i.ibb.co.com/6MTPLf9/samuel-angor-IHk-YPDano-Ug-unsplash.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Oppo Find X9",
+    "price": 80000,
+    "rating": 4.4,
+    "description": "A premium phone with strong camera features, fast charging, and a vibrant display. Perfect for users who want a stylish phone with powerful camera capabilities.",
+    "image": "https://i.ibb.co.com/6MTPLf9/samuel-angor-IHk-YPDano-Ug-unsplash.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Vivo X300 Pro",
+    "price": 78000,
+    "rating": 4.3,
+    "description": "High performance phone with excellent camera quality, smooth display, and long battery life. Great for everyday users who also love photography and gaming.",
+    "image": "https://i.ibb.co.com/7x0Ct9Q7/amanz-0j-W4t6-HN54-unsplash.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Realme GT 6",
+    "price": 60000,
+    "rating": 4.2,
+    "description": "A performance-focused phone with fast charging, powerful processor, and smooth display. Ideal for gamers and users who want high speed at a reasonable price.",
+    "image": "https://i.ibb.co.com/cXKxsNFC/52f92b986bcc3329b0bc0edeb546c752.webp"
+  },
+  {
+    "id": "9",
+    "name": "Samsung Galaxy A55",
+    "price": 42000,
+    "rating": 4.1,
+    "description": "A great mid-range phone with a good display, strong battery life, and reliable camera performance. Perfect for users who want a balance of features and affordability.",
+    "image": "https://i.ibb.co.com/ZpQJ7Lpp/Samsung-Galaxy-A55-5-G-launched-with-an-Exynos-1480-chip-a-120-HZ-Super-AMOLED-display-and-a-5000m-Ah.webp"
+  },
+  {
+    "id": "10",
+    "name": "iPhone 17",
+    "price": 105000,
+    "rating": 4.4,
+    "description": "A reliable iPhone with strong performance, great camera, and premium build quality. Best for users who want the Apple ecosystem and smooth user experience.",
+    "image": "https://i.ibb.co.com/j9GhXGrm/Crc-WLm-B3-WAhy-E6p-J3g-Ejob.jpg"
+  },
+  {
+    "id": "11",
+    "name": "Iqoo 13",
+    "price": 36000,
+    "rating": 4.0,
+    "description": "Budget-friendly phone with a good display, decent performance, and long battery life. Best for students and everyday users who want a reliable phone without spending too much.",
+    "image": "https://i.ibb.co.com/mF0Nf0KP/i-QOO-13-fonearena-8-1024x695.jpg"
+  },
+  {
+    "id": "12",
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "price": 28000,
+    "rating": 4.1,
+    "description": "A great budget phone offering strong performance, long battery life, and a decent camera. Best for users who want maximum value for their money.",
+    "image": "https://i.ibb.co.com/nsHZ6y66/images-1.jpg"
+  },
+  {
+    "id": "13",
+    "name": "Infinix GT 30 Pro",
+    "price": 22000,
+    "rating": 3.9,
+    "description": "Affordable phone with a good camera and long battery life. Suitable for basic users and people who want a simple phone for daily use.",
+    "image": "https://i.ibb.co.com/p6WDtR3P/Infinix-GT-30-price-in-Bangladesh-Pulse-Green.webp"
+  },
+  {
+    "id": "14",
+    "name": "Tecno Spark 40",
+    "price": 18000,
+    "rating": 3.8,
+    "description": "Budget phone with a strong selfie camera and long battery life. Great for social media users who love taking photos and videos frequently.",
+    "image": "https://i.ibb.co.com/0RhC3xVB/maxresdefault.jpg"
+  },
+  {
+    "id": "15",
+    "name": "Poco F7 Pro",
+    "price": 32000,
+    "rating": 4.0,
+    "description": "Powerful mid-range phone with smooth performance and a good display. Perfect for users who want gaming performance at an affordable price.",
+    "image": "https://i.ibb.co.com/ZRkM68Hw/poco-f7-pro-database-result-header.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Motorola Edge 60",
+    "price": 45000,
+    "rating": 3.9,
+    "description": "Smooth Android experience with a clean UI and good battery life. Great for users who prefer simple and reliable phones.",
+    "image": "https://i.ibb.co.com/wr66zkQw/Motorola-Edge-60-Fusion-Blue.webp"
+  },
+  {
+    "id": "17",
+    "name": "Sony Xperia 10 V",
+    "price": 50000,
+    "rating": 4.1,
+    "description": "Premium design with great camera performance and clean software. Best for users who want a stylish phone with solid camera features.",
+    "image": "https://i.ibb.co.com/Gm48sRY/images-2.jpg"
+  },
+  {
+    "id": "18",
+    "name": "IQoo Neo 11",
+    "price": 25000,
+    "rating": 3.7,
+    "description": "Reliable phone with long battery life and clean UI. Ideal for users who want a simple, durable phone with good battery backup.",
+    "image": "https://i.ibb.co.com/5f0J5W4/iqoo-neo11-launched-china.jpg"
+  },
+  {
+    "id": "19",
+    "name": "Samsung Galaxy S24 FE",
+    "price": 38000,
+    "rating": 3.9,
+    "description": "Stylish design with strong camera performance and good display quality. Best for users who want a fashionable phone with decent specs.",
+    "image": "https://i.ibb.co.com/zTdZ33Sr/samsung-galaxy-s24-fe-5g-graphite.jpg"
+  },
+  {
+    "id": "20",
+    "name": "Asus ROG Phone 9",
+    "price": 110000,
+    "rating": 4.8,
+    "description": "Gaming phone with powerful performance, advanced cooling system, and high refresh rate display. Perfect for gamers who want the best performance and speed.",
+    "image": "https://i.ibb.co.com/3H63s0K/as6yqu-Mv7-Ed3-H6p-Xa-J4-FDa-BX5j-Xk-ARGk-UBHusm.jpg"
+  }
+]
